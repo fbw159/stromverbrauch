@@ -1,10 +1,10 @@
 /*
  * Strom-Dashboard – Ablesungen, Verträge, Wohnungen
- * Stand 2026-11-06 09:50 (zuletzt per Dashboard-Eingabe geändert).
+ * Stand 2026-12-18 13:26 (zuletzt per Dashboard-Eingabe geändert).
  * Datenbasis ist die Excel auf dem PC; online eingetragene Ablesungen stehen in offenLokal, bis sie übernommen sind.
  */
 window.STROM = {
- "erzeugt": "2026-11-06 09:50",
+ "erzeugt": "2026-12-18 13:26",
  "quelle": "Stromzaehlerwerte.xlsx",
  "wohnungen": [
   {
@@ -128,6 +128,13 @@ window.STROM = {
    "wohnung": "Hufelandstraße",
    "quelle": "Foto IMG_20261101_131144.jpg (13:11 Uhr)",
    "bemerkung": ""
+  },
+  {
+   "datum": "2026-12-18",
+   "stand": 60828.7,
+   "wohnung": "Hufelandstraße",
+   "quelle": "Eingabe im Dashboard",
+   "bemerkung": ""
   }
  ],
  "vertraege": [
@@ -188,5 +195,7 @@ window.STROM = {
    "quelle": "SWDU: Preisanpassung durch Kostenänderung 16.04.2026"
   }
  ],
- "offenLokal": []
+ "offenLokal": [
+  "2026-12-18"
+ ]
 };
